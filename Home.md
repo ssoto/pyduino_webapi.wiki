@@ -1,7 +1,7 @@
 Welcome to the pyduino_webapi wiki!
 
 # Installation 
-Instalation process is simple. Requires 
+Instalation process is so simple. Project requires python3.5
 
     git clone https://github.com/ssoto/pyduino_webapi/ pyduino_webapi
     cd pyduino_webapi
